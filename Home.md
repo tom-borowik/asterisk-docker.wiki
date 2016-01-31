@@ -1,5 +1,5 @@
 # Remove old container
-docker rm `docker ps --no-trunc -aq`
+docker rm \`docker ps --no-trunc -aq\`
 
 # Remove dangling images
 docker rmi -f $(docker images --filter "dangling=true" -q)
